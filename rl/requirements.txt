@@ -1,0 +1,7 @@
+# DSRL rl/ requirements
+# MsgSerializer is provided by the local ETHRC-Humanoid-Isaac-GR00T submodule (not pip-installable).
+
+torch>=2.0.0
+numpy>=1.24.0
+pyzmq>=25.0.0
+msgpack>=1.0.0

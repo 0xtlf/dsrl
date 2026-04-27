@@ -1,0 +1,6 @@
+[submodule "ETHRC-Humanoid-Isaac-GR00T"]
+	path = ETHRC-Humanoid-Isaac-GR00T
+	url = https://github.com/ETHRoboticsClub/ETHRC-Humanoid-Isaac-GR00T
+[submodule "ETHRC-Humanoid-WholeBodyControl"]
+	path = ETHRC-Humanoid-WholeBodyControl
+	url = https://github.com/ETHRoboticsClub/ETHRC-Humanoid-WholeBodyControl
